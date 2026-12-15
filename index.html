@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>HisobPro — Buxgalteriya Hisobi va Moliyaviy Boshqaruv Tizimi</title>
+    <meta
+      name="description"
+      content="Korxonalar uchun ikki yoqlama yozuvli buxgalteriya hisobi, schyotlar rejasi (21-BHMS), hisob-fakturalar, aylanma-qoldiq vedomosti va moliyaviy hisobotlar platformasi."
+    />
+    <meta property="og:title" content="HisobPro — Buxgalteriya Hisobi va Moliyaviy Boshqaruv Tizimi" />
+    <meta
+      property="og:description"
+      content="Korxonalar uchun ikki yoqlama yozuvli buxgalteriya hisobi, schyotlar rejasi (21-BHMS), hisob-fakturalar, aylanma-qoldiq vedomosti va moliyaviy hisobotlar platformasi."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0D6E52" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="HisobPro" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('hisobpro_theme');
+          var isDark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#0B111A');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F8FA] dark:bg-[#0B111A] text-slate-900 dark:text-slate-100 antialiased selection:bg-emerald-600/20 selection:text-emerald-900 dark:selection:text-emerald-100 transition-colors duration-150">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

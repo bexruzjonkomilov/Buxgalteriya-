@@ -1,0 +1,8 @@
+{
+  "name": "Top School Academy",
+  "description": "Top School o'quv markazi uchun iOS va Android mobile boshqaruv, video darslar, yo'qlama, yakuniy imtihon va PDF sertifikat ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
